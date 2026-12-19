@@ -1,0 +1,23 @@
+From: "J. Henderson" <jhenderson_NOSPAM@attbi.com>
+Newsgroups: comp.os.ms-windows.nt.admin.misc
+Subject: Re: Building breaker tripping every Sunday at 03:00 -- SOLVED
+Date: Sun, 13 Apr 2003 04:12:09 -0500
+Message-ID: <b7d8k2$4m9$1@slb6.atl.mindspring.net>
+X-Newsreader: Forte Agent 1.93/32.576 English (American)
+
+For anyone following the thread from February: it was not the HVAC, it was
+not the cleaning crew, and it was not a bad UPS.
+
+I stayed in the building tonight with a clamp meter on panel B. At
+03:00:00 sharp, every single Sony Trinitron and Dell P991 on the third floor
+made the degauss noise at the exact same second and three 20A circuits
+went dark at once.
+
+Culprit is C:\WINDOWS\system32\dgauss32.exe (service name DGaussSched).
+Because all 140 XP boxes sync to the PDC, they all fire the VESA degauss
+command in lockstep. Six CRTs per circuit hitting degauss at the exact same
+millisecond is an instant 30+ amp spike. Two months of Sunday morning calls
+and two fried departmental file servers under people's desks because
+Microsoft wanted to keep the monitors pretty.
+
+Disabling DGaussSched via GPO fixed it. Going to sleep now.
