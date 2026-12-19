@@ -9,4 +9,4 @@ Microsoft never published a Knowledge Base article for the behavior, though `dga
 `usenet-2003-04-13.txt` contains the original post from April 13, 2003, preserved verbatim with personal contact details stripped. `disable_dgauss32.reg` is the registry mitigation used on RTM/SP1 boxes to set `DGaussSched` to disabled (`0x4`).
 
 Canonical writeup: https://sawyer.systems/dgauss32  
-Zenodo archival note: https://doi.org/10.5281/zenodo.XXXXXXX
+Zenodo archival note: https://doi.org/10.5281/zenodo.25429224
