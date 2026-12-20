@@ -8,5 +8,7 @@ Microsoft never published a Knowledge Base article for the behavior, though `dga
 
 `usenet-2003-04-13.txt` contains the original post from April 13, 2003, preserved verbatim with personal contact details stripped. `disable_dgauss32.reg` is the registry mitigation used on RTM/SP1 boxes to set `DGaussSched` to disabled (`0x4`).
 
+Build note (Dec 2026): Based on follow-up checks against retail XP Professional SP1 ISOs, `dgauss32.exe` does not appear to have shipped in standard retail media. It was likely bundled exclusively in specific OEM or Volume License (VLK) enterprise deployment images (such as early-2003 Dell OptiPlex corporate builds).
+
 Canonical writeup: https://sawyer.systems/dgauss32  
 Zenodo archival note: https://doi.org/10.5281/zenodo.25429224
